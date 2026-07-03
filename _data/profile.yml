@@ -5,8 +5,8 @@ title: "Incoming Ph.D. student at the University of Maryland, College Park"
 
 photo: "/images/hojin.png"
 
-email: "hojinchoi.2001@gmail.com"
-location: "Seoul, Korea"
+email: "hjchoi26@umd.edu"
+location: "College Park, MD, USA"
 
 social:
   - icon: "ai ai-google-scholar"
@@ -22,21 +22,27 @@ social:
 typing_lines:
   - "Hello! I'm Hojin, an incoming Ph.D. student at the University of Maryland,
   College Park."
-  - "I want to build a secure and reliable software ecosystem by developing
-  automated testing and repair"
+  - "As a researcher in computer science, I am excited to embark on this
+  new journey and contribute to the field of software security."
 
-bio: "I recently received my B.S. in Computer Science and Engineering from
+bio: " I'm an incoming Ph.D. student in Computer Science at the University of
+Maryland, College Park, starting in Fall 2026. Advised by <a href=\"https://surrealyz.github.io/\">Prof. Yizheng Chen</a>,
+I'm working on security and privacy of AI Agents. <br><br>
+
+
+I recently received my B.S. in Computer Science and Engineering from
 <strong>Sogang University</strong>, Seoul, Korea (Mar. 2020 – Feb. 2026),
-graduating <em>Summa Cum Laude</em> (3rd out of 73). <br><br>
+graduating <em>Summa Cum Laude</em> (3rd out of 73). "
 
-I conducted research at the <a href=\"https://islab-sogang.github.io/\">Information Security Lab</a> under the
-supervision of Prof. Jaeseung Choi. My research focuses on <strong>program
-analysis</strong> and <strong>software security</strong>, with a particular
-interest in automated testing and repair techniques for smart contracts."
+# I conducted research at the <a href=\"https://islab-sogang.github.io/\">Information Security Lab</a> under the
+# supervision of Prof. Jaeseung Choi. My research focuses on <strong>program
+# analysis</strong> and <strong>software security</strong>, with a particular
+# interest in automated testing and repair techniques for smart contracts."
 
 interests:
-  - "Program Analysis"
   - "Software Security"
+  - "AI Security"
+  - "Software Engineering"
 
 trajectory:
   - img: "/images/umd.png"

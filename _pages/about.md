@@ -3,6 +3,7 @@ permalink: /
 title: "About"
 layout: single
 author_profile: false
+sitemap: true
 redirect_from:
   - /about/
   - /about.html

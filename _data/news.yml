@@ -1,4 +1,12 @@
 - year: "2026"
+  badge: "Education"
+  content: "Started my Ph.D. at <strong>University of Maryland, College Park</strong> under the supervision of <strong>Prof. Yizheng Chen</strong>."
+
+- year: "2026"
+  badge: "Paper"
+  content: "IConFuzz paper accepted at <em> Computers, Materials & Continua (CMC)</em>."
+
+- year: "2026"
   badge: "Honor"
   content: "Graduated <strong>Summa Cum Laude</strong> (3rd out of 73) from Sogang University, Feb. 2026."
 
