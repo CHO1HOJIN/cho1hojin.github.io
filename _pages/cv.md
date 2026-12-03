@@ -25,6 +25,14 @@ redirect_from:
   <span class="section-title">Education</span>
   <div class="cv-list">
     <div class="cv-item">
+      <div class="cv-period">Aug. 2026 – Present</div>
+      <div class="cv-content">
+        <strong>University of Maryland, College Park</strong>, MD, USA<br/>
+        Ph.D. in Computer Science<br/>
+        Advisor: Prof. Yizheng Chen
+      </div>
+    </div>
+    <div class="cv-item">
       <div class="cv-period">Mar. 2020 – Feb. 2026</div>
       <div class="cv-content">
         <strong>Sogang University</strong>, Seoul, Korea<br/>
@@ -38,6 +46,13 @@ redirect_from:
 <div class="section">
   <span class="section-title">Research Experience</span>
   <div class="cv-list">
+    <div class="cv-item">
+      <div class="cv-period">Aug. 2026 – Present</div>
+      <div class="cv-content">
+        <strong>Graduate Research Assistant</strong>, Maryland Cybersecurity Center (MC²), University of Maryland, College Park<br/>
+        Advisor: Prof. Yizheng Chen
+      </div>
+    </div>
     <div class="cv-item">
       <div class="cv-period">Feb. – Jun. 2025</div>
       <div class="cv-content">

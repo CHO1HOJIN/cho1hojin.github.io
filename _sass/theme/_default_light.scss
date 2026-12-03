@@ -2,10 +2,10 @@
     DEFAULT THEME - LIGHT VERSION
     ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #2563eb;
-$secondary-color            : #1d4ed8;
-$secondary-color-strong     : #1d4ed8;
-$secondary-color-soft       : #dbeafe;
+$primary-color              : #a12d3a;  /* muted UMD red */
+$secondary-color            : #7f2230;
+$secondary-color-strong     : #7f2230;
+$secondary-color-soft       : #f3e9e8;
 $gray                       : #5f6d7c;
 $dark-gray                  : mix(#000, $gray, 55%);
 $darker-gray                : mix(#000, $gray, 72%);
@@ -33,27 +33,27 @@ $sidebar-screen-min-width   : 1024px;
 :root {
     --global-base-color                 : #{$primary-color};
     --accent-primary-color              : #{$primary-color};
-    --accent-primary-strong-color       : #0a5164;
+    --accent-primary-strong-color       : #7f2230;
     --accent-secondary-color            : #{$secondary-color};
     --accent-secondary-strong-color     : #{$secondary-color-strong};
     --accent-secondary-soft-color       : #{$secondary-color-soft};
-    --global-bg-color                   : #f4f6f9;
-    --global-footer-bg-color            : #edf0f5;
-    --global-border-color               : #dde3ed;
-    --global-dark-border-color          : #c8d0de;
-    --global-code-background-color      : #eef2fb;
+    --global-bg-color                   : #f8f7f5;
+    --global-footer-bg-color            : #f0eeeb;
+    --global-border-color               : #e4dfd9;
+    --global-dark-border-color          : #cfc8c0;
+    --global-code-background-color      : #f2efeb;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : #738195;
     --global-link-color                 : #{$darker-gray};
-    --global-link-color-hover           : #2563eb;
+    --global-link-color-hover           : #{$primary-color};
     --global-link-color-visited         : #{$dark-gray};
     --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : #2563eb;
+    --global-masthead-link-color-hover  : #{$primary-color};
     --global-text-color                 : #{$dark-gray};
     --global-text-color-light           : #607285;
-    --global-thead-color                : #e5ecf4;
-    --ui-surface-color                  : #f4f6f9;
-    --ui-surface-muted-color            : #edf0f5;
+    --global-thead-color                : #efebe7;
+    --ui-surface-color                  : #f8f7f5;
+    --ui-surface-muted-color            : #f3e9e8;
     --ui-elevated-shadow                : 0 10px 26px rgba(20, 43, 70, 0.08);
     --ui-hover-shadow                   : 0 18px 38px rgba(20, 43, 70, 0.14);
 }
