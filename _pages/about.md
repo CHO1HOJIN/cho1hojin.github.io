@@ -65,7 +65,7 @@ redirect_from:
 
         <div class="bio-meta-block">
           <h4>Interests</h4>
-          <ul>
+          <ul class="interest-chips">
             {% for item in p.interests %}
               <li>{{ item }}</li>
             {% endfor %}
@@ -117,7 +117,7 @@ redirect_from:
     {% for item in site.data.news %}
       <li class="news-item">
         <span class="news-date">{{ item.year }}</span>
-        <span class="news-badge">{{ item.badge }}</span>
+        <span class="news-badge" data-badge="{{ item.badge | downcase }}">{{ item.badge }}</span>
         <span class="news-content">{{ item.content }}</span>
       </li>
     {% endfor %}
