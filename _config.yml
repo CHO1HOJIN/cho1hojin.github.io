@@ -248,7 +248,8 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      classes: post-page
+      author_profile: false
       read_time: true
       comments: true
       share: true
